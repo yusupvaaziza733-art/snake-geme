@@ -1,0 +1,30 @@
+Build a modern, responsive Instagram-like social media web application with a clean mobile-first UI (bottom navigation on mobile, sidebar on desktop) and full client-side state + mock/local persistence (structured so it can easily be connected to a real backend/API later).
+
+Core features to implement:
+1. Chat (Direct Messages):
+   - Conversation list with search, unread indicators, and active user status.
+   - Real-time-style message thread (send/receive text, timestamps, auto-scroll, optional image/emoji).
+2. Create Post / Video:
+   - Modal/drawer to publish a photo post or video post with caption, location/tags, and preview.
+   - Feed displaying posts in chronological order with author info, media player for videos, and action bar.
+3. Stories:
+   - Horizontal stories bar at the top of the feed.
+   - "Add Story" flow (upload image/video, optional short text overlay) with 24h-style expiry metadata (or mock timer).
+   - Full-screen story viewer with progress bar, prev/next navigation, pause on hold, and reply/close controls.
+4. Comments:
+   - Comment drawer/modal or inline section on each post/video.
+   - Add new comments, show commenter name/avatar/time, and live comment counter update.
+5. Likes:
+   - Toggle like on posts/videos (and double-tap on media to like with heart animation).
+   - Live like counter and persisted liked state.
+6. Save / Bookmark:
+   - Toggle save/bookmark on posts/videos.
+   - Dedicated "Saved" tab in the user's profile showing bookmarked items.
+7. Share / Send Video to Someone:
+   - Share modal listing users/chats with search and "Send" button.
+   - Sending a video/post shares it directly into that user's Chat thread as a shared media card (plus copy-link fallback).
+
+Technical & UX requirements:
+- Clean component architecture, reusable UI components, loading/empty states, and toast notifications.
+- Seed initial mock data (users, stories, posts, videos, comments, chats) so the app works immediately on first run.
+- Include brief setup/run instructions and clearly mark where backend/Auth/Storage (e.g., Supabase/Firebase/REST + WebSockets) should be plugged in.
